@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+lxml
+pyyaml
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+python-dateutil
+faster-whisper
+yt-dlp
+streamlit

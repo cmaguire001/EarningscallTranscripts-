@@ -1,0 +1,30 @@
+company:
+  ticker: ONTO
+  name: Onto Innovation
+  ir_events_url: https://investors.ontoinnovation.com/events-and-presentations/default.aspx
+
+paths:
+  raw_html: data/raw_html
+  audio: data/audio
+  transcripts: data/transcripts
+  processed: data/processed
+
+scraper:
+  user_agent: Mozilla/5.0 (compatible; ONTO-Quant-Bot/1.0)
+  timeout_seconds: 30
+  max_pages: 15
+
+transcription:
+  model_size: small
+  language: en
+  beam_size: 5
+
+analysis:
+  min_years: 2
+  keywords:
+    - ai demand
+    - advanced packaging
+    - tight supply
+    - capacity constraints
+    - macro weakness
+    - customer digestion
